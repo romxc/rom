@@ -1,0 +1,35 @@
+{
+
+"media": [
+
+  {"id": "img_intro", "type": "image", "title": "ပုံ စမ်းသပ်", "url": "pics/enc/enci1.jpg", "thumb": "thumbs/thumbimg.webp", "encrypted": true, "locked": true, "gallery": false, "size": 0, "v": 1 },
+  {"id": "aud_intro", "type": "audio", "title": "အသံ စမ်းသပ်", "url": "auds/enc/aud01.mp3", "thumb" :"thumbs/thumbaud.webp", "encrypted": true, "locked": true, "size": 500000, "v": 2 },
+  {"id": "vid_intro", "type": "video", "title": "ဗီဒီယို စမ်းသပ်", "url": "vids/enc/sample.mp4", "thumb":"thumbs/thumbvid.webp", "encrypted": true, "locked": true, "size": 5000000, "v": 1 },
+
+  {"id": "ss_01", "type": "image", "title": "01", "url": "enc:q9iHjsdP9z0m9Ur6X2djeX/O4s/QQO5d+uwa/2L7zsKPnA0riZryXKrKiWSHuqoOai+wrxkQ5azHfoKsNy/9xzbMnT+/2oPte+h3QPcMgyoPz1JBgcjvWFNu7HgMuQTw0CbkDK0sv+NtWmlJzCQtujN/A/hp9EyXLNp68sBdusk=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_02", "type": "image", "title": "02", "url": "enc:d+YL2eyMtPi6CUM02VqkmzSOPADtVCQetN+wyfgcepIoO4K+VjTgEixcHvL+xHENcbX/Y9j2hXRmq23w/d761rZdVF+HTDwu7PW0EnbnDCFLGd9JmtFkX9nws9rbx3ZsvkggU02q/EaPnqcbCiIyi6Q7JUAFRlIrZfMcBpxODMQ=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_03", "type": "image", "title": "03", "url": "enc:x8w/Sf5oBBuMZKw/fxH+kpfOsFfI6wDvy7se0av622ywGS5HZ1AlHaHVoLjfpTPov1pP5dcRbRD3lFwZLfsikr8CkJ4VyDnivlGMDh7/N7jNJ4/yuLXa9RD97634CvruPYMJGfHB9LnhqSYLQQmJtYQYSLPppMA7UtAq7c8taKM=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_04", "type": "image", "title": "04", "url": "enc:8gghJbdA0wMsZl1bDqJF6TL2r+UdcmtfndcxwMLcl8JNuixsjqVhxIp6kc3jmKVofOxgXuDC64HH2dOt0V17bZaHX3RlSLtC25SQIOswXjwptmYP8/OxbxYUgh05Tt4KWrYgyeGdunzfIyV0azPYPs4QWX6zfdrVgqVqXwxGLBA=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_05", "type": "image", "title": "05", "url": "enc:7LsEQkbhWm55UcNO5I+Iq0ZbzkBaNF5f5vunRKEPCJ9i9uyqd9OSlStzgpq2VudgbhDHsscooLbbcuJ6EAX7PLU9pghghuz3SexjwWCWasB2QAOy9ERPLZdpcDaZDwso3Hz9rUa8l3s8EMMXNgXYCwZ4592Nu+gkdF/Ne6Hf87k=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_06", "type": "image", "title": "06", "url": "enc:YcjXm43Fip61XzRAbX6Znq5RudvyMH2IEqLeIl3vGxUvhAzMAF9l1RTeneUC0/tq0fKUB+APWI9UgSnK5FrsNiB8xMaX8aOvZp6dv7bdvpZenCaoWIP4MOU8v0/prpjOg7maEaDWsQNROofRkSvMUDgZP8Q8jKoqCYy3/ftx2yI=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_07", "type": "image", "title": "07", "url": "enc:xDVqIZzBJi9eERC73NlRiCjjwUp7nKbbPnoYw1ZhxS7ni1G0rJ32V4Tl3KRACSuoCYzQ5/Dm4Gi584ZYeE7m1LxOs94nfq3pHkr6Gkd6BEJMl1sYMAWAx775Auw/Cfa/Bg+YltkHfeUEgcD8xmFE042qq2vN4hf2eOgNKclKQjA=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_08", "type": "image", "title": "08", "url": "enc:gZkkHYHpSGZO/Y9d4t12QmBJHfkug4JTUmTIA4MzAYvuvuxWMWAsrKwpnkHSVlUkp3fpyGiPmqnccx+r/aTCYHmGNbcLk3HPwaax/HnmXNt5Qt/wRN4jxBdIDYBtRjWJeMBTTDHu4D2Nu0uGeSt2wbTjPiXNfb2h2MbhhJL7K3o=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_09", "type": "image", "title": "09", "url": "enc:y51/e7FVCbjOcg+2Q4LNS1bkW62+a5aCGDBnS6EmzolAPlz2tU8vXskuDFE4oHh3oNbcDbHRuCmUFTKWfeH/7hqsxu8cDsxpfO2vuRDmC4Vd4wol+4DprOj0mczaaFzrPFGK1LdEywB+FlexEqrcpg1uPZSV30ZPg22QRupTDBM=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_10", "type": "image", "title": "10", "url": "enc:TzqK4qGobrrhHqQc/jK4uxMi5kypXt9L1FcUDfSY9DzYajV8cAHu4pwxSjklyHsmheDhc+r5O6/R2GrThxC+m7zEc+8/gLfh0NXE4FiK77mrqpnDfIa9G8gJLnb/1SKBG1d72eKH61Hy3RFwibjIIGvxCn+iwFEz6vCKpBLRYLU=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_11", "type": "image", "title": "11", "url": "pics/gallery/ss11.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_12", "type": "image", "title": "12", "url": "pics/gallery/ss12.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_13", "type": "image", "title": "13", "url": "pics/gallery/ss13.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_14", "type": "image", "title": "14", "url": "pics/gallery/ss14.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_15", "type": "image", "title": "15", "url": "pics/gallery/ss15.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_16", "type": "image", "title": "16", "url": "pics/gallery/ss16.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_17", "type": "image", "title": "17", "url": "pics/gallery/ss17.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_18", "type": "image", "title": "18", "url": "pics/gallery/ss18.jpg", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+  {"id": "ss_19", "type": "image", "title": "19", "url": "enc:H7U5oIyFaP6Ec9zNo1umHTDbsXWOO7ux9EFHYUY8Bj3vcwg/7YQ1M+OaL9U4V4TTLGa1r+0KukHLv6x0taOcanCyy5vUQJhQmzj3E2d+6zvDL352MxgQYfQn5D8kkvdpTErM+ZFhk7fQjaiQw/zkU57v2zsJUzSqz/AS53xQSaY=", "thumb": "thumbs/thumbi.png", "size": 0, "v": 1 },
+   {"id": "ss_20", "type": "image", "title": "အိပ်ရေးမဝဘူး", "url": "enc:H7U5oIyFaP6Ec9zNo1umHTDbsXWOO7ux9EFHYUY8Bj3vcwg/7YQ1M+OaL9U4V4TTLGa1r+0KukHLv6x0taOcanCyy5vUQJhQmzj3E2d+6zvDL352MxgQYfQn5D8kkvdpTErM+ZFhk7fQjaiQw/zkU57v2zsJUzSqz/AS53xQSaY=", "thumb": "thumbs/thumbi.png", "encrypted": true, "size": 0, "v": 1 },
+
+  {"id": "lock_01", "type": "image", "title": "မူရင်းနှစ်", "url": "enc:cEuSR4qU5ifwMsQiME7fU6IS7KdAtkomrR/SFbcLfVa3c8mQwxWqSMYB7sM2mXqy9WIf6xOlkWOXBRsIIiVGp20YWC0iXqYIkiJGl0hLytfd8JVK8J4i/SZx5TsaTk9lx6ikzHB2UwidsRJwBPoj86HZr9VOWxOCBdv147TDgRo=", "thumb": "thumbs/thumbi.png", "encrypted": true, "locked": true, "size": 0, "v": 1 },
+{"id": "lock_02", "type": "image", "title": "မူရင်းတစ်", "url": "enc:bvkpg1+sVZm4tpmVQ2Q1PU00nQonmSTBanBOGW/f5YHue8wxp4KlNTkclvfWLWUrtea7ayWfcn3reQigY/s3SXotVIDrOGvC0mA5JKBKWrK/joKMtt9GGNu4HpgWoxWEYUATK1z2uWCnLZcgPyD/lHdcEtnDp225FbYXDhJSUTo=", "thumb": "thumbs/thumbi.png", "encrypted": true, "locked": true, "size": 0, "v": 1 }
+
+]
+
+}

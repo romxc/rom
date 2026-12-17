@@ -1,0 +1,202 @@
+{
+  "title": "စာဖတ်ကြပါ",
+  "video_enc": false,
+  "stories": [
+    {
+      "id": "stosho",
+      "title": "အိုရှိုး ဆိုတာ ဘယ်သူလဲ",
+      "file": "story/oshogemini.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 2.1,
+      "tags": [
+        "သမိုင်းကြောင်း",
+        "ဇာတ်ကြောင်း"
+      ],
+      "teaser": "အိုရှိုးကို နိုင်ငံ ၂၁ ခုက ပိတ်ပင်ခြင်း",
+      "intro": "အိုရှိုးကို နိုင်ငံ ၂၁ ခုက ဝင်ခွင့်မပေးခဲ့ပါဘူး။ ဘာကြောင့်လဲ၊ ဘယ်လိုလူလဲ ဆိုတာ ဇာတ်လမ်းထဲမှာ ကြည့်ရအောင်။",
+      "group": "လူ့အနွယ်တွေ",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=13yXseCQ_1MTxU8Wh2ZbDXm3Z6z1fuBaJ&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio\nဘာသာပြန်သူ - ရဲထိုက်"
+    },
+    {
+      "id": "never",
+      "title": "ပထမဆိုတာ မရှိပါဘူး",
+      "file": "story/neverfirst.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 4.2,
+      "tags": [
+        "ဖြစ်ချင်စိတ်လား"
+      ],
+      "teaser": "ထိပ်ဆုံးရောက်အောင် သွားရမယ်ဆိုပြီး ပထမဆု လိုက်ယူမလို့လား",
+      "intro": "ဘယ်နယ်ပါယ်မှာ ဖြစ်ဖြစ် ကိုယ့်ထက်‌ ခြေတလှမ်းသာနေကြတာချည်းပါပဲ။",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1gbyQYb7tZ6ipXmK5VGMRImiKEv74hqRI&export=download",
+      "cover_v": 2,
+      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+    },
+    {
+      "id": "c02",
+      "title": "မိုးခါးရေ",
+      "file": "story/c02.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 4.8,
+      "tags": [
+        "လူညီရင် ဤကိုကျွဲဖြစ်"
+      ],
+      "teaser": "မင်းဘယ်လောက်ပဲ ကောင်းနေပါစေ",
+      "intro": "အများနဲ့ ချိန်ဆလိုက်ရင် ဤ ဆိုတဲ့ ရေးသားမှု စာလုံးတောင် ကျွဲလို့ဖတ် ချင်ဖတ်ရပါမည်။ ဘာလို့လဲ?",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1wiw2xQafcOdaZfGbuW3sWOhN6tKuP66Z&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "id": "peace_01",
+      "title": "အပိုင်း (၁)",
+      "file": "story/peace_01.json",
+      "v": 1,
+      "series": "နိုင်ငံရေး သမားတွေဆိုတာ",
+      "level": "လူလတ်",
+      "rating": 4.7,
+      "tags": [
+        "အော်ကလီ ဆန်နိုင်သည်"
+      ],
+      "teaser": "အမှန်တော့ ငြိမ်းချမ်းရေးဆိုတာ ဘယ်တုန်းကမှ မရှိခဲ့ပါဘူး။",
+      "intro": "ဒုတိယ ကမ္ဘာစစ်ကြီးပြီးသွားတဲ့အခါ ငြိမ်းချမ်းရေး ပြန်ရပြီဆိုတော့ နိုင်ငံရေးသမားတွေ ဘာလုပ်ကြမလဲ? ဆိုတာလေ",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "after": "peace_01",
+      "id": "peace_02",
+      "title": "အပိုင်း (၂)",
+      "file": "story/peace_02.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 4.8,
+      "tags": [
+        "အော်ကလီ ဆန်နိုင်သည်"
+      ],
+      "teaser": "၁၉၄၅ ခုနှစ်ကတည်းက ဘာတွေ ဖြစ်ပျက် နေသလဲဆိုတာ ကျွန်တော် ခင်ဗျားကို အတိအကျ ပြောပြမယ်",
+      "intro": "၁၉၄၅ ခုနှစ်နောက်ပိုင်း ဖွံ့ဖြိုးဆဲနိုင်ငံ (၆၆) နိုင်ငံမှာ စစ်ပွဲပေါင်း (၁ဝ၅)ပွဲ ဖြစ်ပွားခဲ့တယ်။ ဒီကိစ္စနဲ့ ပတ်သက်ပြီး တစ်ယောက်တလေကတော့ လိုလို လားလား သိချင်စိတ်နဲ့ မေးတာရှိတယ်။",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "after": "peace_02",
+      "id": "peace_03",
+      "title": "အပိုင်း (၃)",
+      "file": "story/peace_03.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 4.2,
+      "tags": [
+        "အော်ကလီ ဆန်နိုင်သည်"
+      ],
+      "teaser": "ဒုတိယကမ္ဘာစစ်မှာ ဂျူးလူမျိုး (၆)သန်းပဲ သေခဲ့တယ်",
+      "intro": "လူပေါင်း (၁၆)သန်း အသတ် ခံခဲ့ရပြီ။ အဲ့ဒါတောင် ခုအချိန်အထိ စာသင်ကျောင်းတွေ၊ ကောလိပ်တွေ၊ တက္ကသိုလ်တွေမှာ ထပ်ချည်းတလဲလဲ ပြောနေတဲ့ စကားတစ်ခွန်းက",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "after": "peace_03",
+      "id": "peace_04",
+      "title": "အပိုင်း (၄)",
+      "file": "story/peace_04.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 3.6,
+      "tags": [
+        "အော်ကလီ ဆန်နိုင်သည်"
+      ],
+      "teaser": "ကလေး သူငယ်ပေါင်း သန်း (၂၅၀) ဟာ အခြေခံ ပညာရေးတောင် သင်ခွင့် မရကြပါဘူး။",
+      "intro": "ဒါတွေကို နိုင်ငံရေးသမားတွေပဲ လုပ်နေကြတာ။ သူတို့ဟာ ဘယ်သူမှ ဝင်ရောက် စွက်ဖက်တာ မကြိုက်သလို သူတို့အပေါ်မှာ ဘယ်သူမှ ရှိနေလို့လည်း မရဘူး။",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "after": "peace_04",
+      "id": "peace_05",
+      "title": "ဇာတ်သိမ်းပိုင်း",
+      "file": "story/peace_05.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 2.8,
+      "tags": [
+        "အော်ကလီ ဆန်နိုင်သည်"
+      ],
+      "teaser": "လူဦးရေ တိုးပွားမှု နှုန်းအတိုင်းဆိုရင် ကမ္ဘာကြီးရဲ့ ဒေသတစ်ဝက်ဟာ ရေကို နှစ်ဆ ပိုလိုအပ်လာမှာ သေချာတယ်။",
+      "intro": "အချက်အလက်များအရ ကမ္ဘာလုံးဆိုင်ရာ မြေယာ ဆုံးရှုံးမှုဟာ တစ်နှစ်ကို ဟက်တာသန်း (၂ဝ) နှုန်းနဲ့ လယ်ကွင်းတွေ၊ စားကျက်မြေတွေဟာ သုည ထုတ်လုပ်မှု အဆင့်ကို လျော့ကျ သွားတယ်လို့ ဆိုပါတယ်။",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1mv7jCmytaBjcIWVa7jjVk5XYwx-l5jVB&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (နာမည်)\nပုံ - (ရင်းမြစ်)\nတေး - (ရင်းမြစ်)"
+    },
+    {
+      "id": "atta",
+      "title": "အတ္တထဲက ထွက်ပါ",
+      "file": "story/atta.json",
+      "v": 1,
+      "level": "လူလတ်",
+      "rating": 4.1,
+      "tags": [
+        "သတ်မှတ်ချက်တိုင်းလား"
+      ],
+      "teaser": "မိဘတွေရဲ့ အတ္တ မိမိရဲ့ ဖြစ်တည်မှုက ကိုက်ရဲ့လား",
+      "intro": "သက်ရောက်မှုက မထင်မှတ်ပဲ ကြီးလာရင်း အတ္တတွေထဲမှာ ပိတ်မိနေတက်ကြပါတယ်။ မိမိလည်း ထိုသို့ဖြစ်နေပြီလား",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1Y6QNqMPiwakHCsZ3uS8Jfv7s8R_pNq02&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (လူ့အတ္တ)\nပုံ - (снежинка)\nတေး - (စာအုပ်မှ)"
+    },
+    {
+      "id": "vango",
+      "title": "မူရင်းကို လေးစားပါ",
+      "file": "story/vango.json",
+      "v": 1,
+      "level": "လူငယ်",
+      "rating": 3.8,
+      "tags": [
+        "မူရင်းကိုလေးစားပါ"
+      ],
+      "teaser": "ဗန်းဆန့်ဗန်ဂိုးဆို သူလည်း သူများရဲ့ အနုပညာကို တုပဖူးပါတယ်။",
+      "intro": "ဗင်းဆန့်ဆို သူကူးယူကြောင်း ဝန်ခံရဲသလို ကျွန်မတို့လဲ ကူးယူမိရင် မူရင်းက ဘယ်သူပါလို့ ဝန်ခံလိုက်ရုံနဲ့ အပြစ် မကြီးလှပါဘူး။",
+      "group": "လေဒီဟဂ်မြန်မာ",
+      "enc": false,
+      "cover": "https://drive.usercontent.google.com/download?id=1w0H4sKsLx7TPqDnDIx8bC65YmXVavxNt&export=download",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - ဦးဦးအတီး\nပုံ - ༺xxladyhug༻\nတေး - suno studio"
+    },
+    {
+      "id": "dhamma01",
+      "title": "အစဆိုတာ မသိခြင်းက",
+      "file": "story/dhamma01.json",
+      "v": 1,
+      "level": "လူကြီး",
+      "rating": 2.6,
+      "tags": [
+        "ပရမတ်အမြင်များ"
+      ],
+      "teaser": "လောကကြီး ဘယ်ကစလဲ",
+      "intro": "ဘာသာတရားတိုင်းဟာ သူနည်းသူ့ဟန်နဲ့ ဆုံးဖြတ် သုံးသတ်နေကြတာပါပဲ။ ဗုဒ္ဓဓမ္မအရ အဝိဇ္ဇာ ဆိုတဲ့ မသိခြင်းက လောကကြီး အစပါပဲနဲ့ အဆင့်မြင့် အသိတရားများ",
+      "enc": false,
+      "cover": "enc:0DSZnNYRoCg4AGzbRIYY8SpG7hYzJ6K1aZUogrIm+Ybmv8ZWJ7tHPmXZUWwgAJ92GR4HvveNE1qAlx6hekAf5PK79efLk9WQwTu9j9RQ4dCCL5+B6UmZXjYysG3Zh0qoRUt3M1QKK3V13efYzI3/7tMcnJ0sn/tT0MK5wgsZWio=",
+      "cover_v": 1,
+      "credit": "ဇာတ်လမ်း - (ဗုဒ္ဓဟောကြားချက်များမှ)\nပုံ - (ဦးဦးအတီး)\nတေး - (suno)\ncredit - ပါချုပ်ဆရာတော် ဒေါက်တာအရှင်နန္ဒမာလာဘိဝံသ"
+    }
+
+  ]
+}

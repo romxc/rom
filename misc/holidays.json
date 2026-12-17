@@ -1,0 +1,28 @@
+{
+  "2026": {
+    "add": [
+      {"date": "2026-Dec-14", "name": "မြန်မာ add စမ်း",
+       "desc": "မနေ့က add", "link": "https://example.com"}
+    ],
+    "replace": [
+      {"date": "2026-12-15", "names": ["မြန်မာ replace စမ်း"]}
+    ],
+    "remove": [
+      {"date": "2026-12-25"}
+    ]
+  },
+  "china": {
+    "2026": {
+      "add": [
+        {"date": "14 Dec 2026", "name": "တရုတ် add စမ်း",
+         "desc": "မနေ့က add", "link": "https://example.com"}
+      ],
+      "replace": [
+        {"date": "Dec 15 2026", "names": ["တရုတ် replace စမ်း"]}
+      ],
+      "remove": [
+        {"date": "2026-Dec-22"}
+      ]
+    }
+  }
+}
