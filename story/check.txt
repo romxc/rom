@@ -1,0 +1,40 @@
+
+
+app နဲ့ JSON ချိတ်မိဖို့ ဒီ ၄ ချက်ကိုပဲ မှတ်ထားပါ
+
+| ဖိုင် | ထဲမှာ ထားရန် |
+|---|---|
+| **စာရင်းဖိုင်** | `stories` (id, title, file, v, cover, credit)၊ ပုံပြင်တိုင်း သုံးမယ့် `characters` |
+| **ပုံပြင်ဖိုင်** (`c02.json`) | `scenes`၊ `bgm`၊ ဒီပုံပြင်ရဲ့ `characters`၊ `puzzles` |
+
+1. **ပုံပြင်ဖိုင် ပြင်ရင်** စာရင်းဖိုင်မှာ အဲဒီပုံပြင်ရဲ့ `"v"` တိုး
+2. **ပုံ/video/အသံကို နာမည်တူနဲ့ အစားထိုးရင်** သက်ဆိုင်ရာ version တိုး (`cover_v`၊ `video_v`၊ `bgm_v`၊ `v`)
+3. jigsaw `id` ကို ပုံပြင်ချင်း **မထပ်ပါစေနဲ့** (c01 → `p1`၊ c02 → `p2`)
+4. `reward_jigsaw` က `p2:1` ကနေ `p2:4` လို **grid × grid အတွင်း** ဖြစ်ရမယ် (grid 2 = ၄ ပိုင်း၊ grid 3 = ၉ ပိုင်း)
+
+"scenes": [
+    {
+      "id": "c02_start",
+      "type": "chapter_title",
+      "sound": "story/c02/audio/intro.mp3",
+      "subtitle": "ရူးစေတဲ့ ရေတွင်း (ပြည့်စုံ)",
+      "next_scene": "c02_s01"
+    },
+
+အသံထည့်ချင်ရင်။
+
+
+aykon
+Android (Java) interactive story app — package com.story.notgame
+ဖိုင်: StoryPlayerDialog, StoryMenuDialog, StoryLoader, StoryData,
+SaveManager, GalleryDialog, SettingsDialog, StorySound, Typer, QuizSound, Media, Ui
+
+ပြီးထား: စာဝဏ္ဏလိုက်ပေါ်, scene fade, quiz အဖြေရော, hint card,
+ပြီးဆုံးကတ်, cover menu, bgm/sound, settings, jigsaw gallery
+
+ကျန်:
+- ဖုန်းတချို့မှာ fullscreen/navigation bar ကွက်လပ် (class ၂ ခု)
+- အစစ် ပုံ/video/အသံ/credit ထည့်ရန်
+- စစ်ဆေး Toast တွေ ဖျက်ရန်
+JSON: စာရင်းဖိုင် (stories, v, cover, credit) + story/c02.json (scenes)
+ပြင်ရင် v တိုး။ patch သေးသေးနဲ့ပဲ ကူညီပါ။

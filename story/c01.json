@@ -1,0 +1,284 @@
+{
+  "message": "အတ္တကြောင့် လူတိုင်း၏နယ်ပယ်တိုင်းတွင် ထိပ်ဆုံးဖြစ်ရန် မဖြစ်နိုင်ဘဲ မိမိတည်ရှိမှုကို မှန်ကန်စွာ နားလည်ရမည်။",
+  "bgm": "story/dishonesty_ego/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "enc:Dz1C8R7JX/pZbrWQ/l/UmoMMteqM+e356Ey/py90T2UD2tQfVR0B1y2AozP0QP9fxr64CLGEWQoXJ79pI9mDkGeT91SDEYQc2iZH+NQcT0jvWMMxHAN0ChiuIvgrU7MEUt1iqYRAfuu2axEI0BPewUqCy+/3FiYKPdptEGyS4xw=",
+      "voice": "story/dishonesty_ego/voice/narrator.mp3",
+      "moods": {
+        "serious": "https://example.com/dishonesty_ego/char/narrator_serious.png"
+      }
+    },
+    {
+      "id": "president",
+      "name": "သမ္မတနှင့် ဝန်ကြီးချုပ်",
+      "color": "#5C6BC0",
+      "side": "left",
+      "image": "https://example.com/dishonesty_ego/char/president.png",
+      "voice": "story/dishonesty_ego/voice/president.mp3",
+      "moods": {
+        "insecure": "https://example.com/dishonesty_ego/char/president_insecure.png",
+        "small": "https://example.com/dishonesty_ego/char/president_small.png"
+      }
+    },
+    {
+      "id": "ali",
+      "name": "လက်ဝှေ့ဘုရင် ကပ်စီးယပ်ကလေး",
+      "color": "#EF5350",
+      "side": "right",
+      "image": "https://example.com/dishonesty_ego/char/ali.png",
+      "voice": "story/dishonesty_ego/voice/ali.mp3",
+      "moods": {
+        "strong": "https://example.com/dishonesty_ego/char/ali_strong.png"
+      }
+    },
+    {
+      "id": "einstein",
+      "name": "သိပ္ပံပညာရှင် အိုင်စတိုင်း",
+      "color": "#26A69A",
+      "side": "right",
+      "image": "https://example.com/dishonesty_ego/char/einstein.png",
+      "voice": "story/dishonesty_ego/voice/einstein.mp3",
+      "moods": {
+        "wise": "https://example.com/dishonesty_ego/char/einstein_wise.png"
+      }
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_dishonesty_ego",
+      "title": "အတ္တနှင့် တည်ရှိမှု",
+      "image": "https://example.com/dishonesty_ego/puzzle.jpg",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "dishonesty_ego_start",
+      "type": "chapter_title",
+      "subtitle": "အတ္တနှင့် လူတိုင်း၏ နယ်ပယ်",
+      "next_scene": "dishonesty_ego_s01"
+    },
+    {
+      "id": "dishonesty_ego_s01",
+      "video_file": "story/dishonesty_ego/vid/s01.mp4",
+      "loop": false,
+      "sound": "story/dishonesty_ego/audio/s01.mp3",
+      "hint": "လူတွေ မရိုးသားချင်ရတဲ့ အဓိကအကြောင်းရင်းကို သတိပြုပါ။",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "လူတွေ ဘာလို့ မရိုးသားချင်ရတာလဲ။ အတ္တ ကြောင့်ပါပဲ။",
+          "mood": "serious"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒီမှာပဲဖြစ်ဖြစ်၊ ဟိုမှာပဲဖြစ်ဖြစ် ဘယ်နေရာမှာမဆို သေချာတာကတော့ ခင်ဗျားရဲ့ရှေ့မှာ လူတချို့က သွားနှင့် ခဲ့ပြီးပြီ။",
+          "mood": "serious"
+        }
+      ],
+      "next_scene": "dishonesty_ego_s02"
+    },
+    {
+      "id": "dishonesty_ego_s02",
+      "image": "story/dishonesty_ego/bg/s02.jpg",
+      "sound": "story/dishonesty_ego/audio/s02.mp3",
+      "lines": [
+        {
+          "who": "president",
+          "text": "ခင်ဗျား အမေရိကန် သမ္မတလည်း ဖြစ်နိုင်ပါတယ်။ ဒါပေမဲ့ လက်ဝှေ့ဘုရင် ကပ်စီးယပ်ကလေး (Muhammad Ali) ရဲ့ ရှေ့ကို ရောက်ရင်တော့ ခင်ဗျား သိမ်ငယ်စိတ်တွေ ခံစားရလိမ့်မယ်။",
+          "mood": "insecure"
+        },
+        {
+          "who": "narrator",
+          "text": "ဘာကြောင့်လဲ ခင်ဗျားမှာ သန်မာထွားကျိုင်းတဲ့ သတ္တဝါ တစ်ကောင်ရဲ့ အင်အားမျိုး မရှိဘူးလေ။",
+          "mood": "serious"
+        },
+        {
+          "who": "ali",
+          "text": "လက်ဝှေ့ဘုရင်ကလေးက ရစ်ဂင် (Ronald Reagan) ရဲ့ နှာခေါင်းကို တစ်ချက် ထိုးလိုက်တာနဲ့ ရစ်ဂင် (Ronald Reagan) နောက်ကောက် ကျပြီး ထနိုင်မှာ မဟုတ်တော့ဘူး။",
+          "mood": "strong"
+        }
+      ],
+      "summary": "လက်ဝှေ့ဘုရင် ကပ်စီးယပ်ကလေးရှေ့မှာ သမ္မတဖြစ်နေရင်တောင် ဘာခံစားရနိုင်သလဲ။",
+      "choices": [
+        {
+          "text": "သိမ်ငယ်စိတ်တွေ ခံစားရလိမ့်မယ်",
+          "next_scene": "dishonesty_ego_q1"
+        },
+        {
+          "text": "အမြဲတမ်း အနိုင်ရနေလိမ့်မယ်",
+          "next_scene": "dishonesty_ego_s02a",
+          "note": "အင်အားချင်း မတူတဲ့အခါ သိမ်ငယ်စိတ် ဖြစ်ပေါ်နိုင်ကြောင်း ဇာတ်လမ်းမှာ ဖော်ပြထားပါတယ်။"
+        }
+      ]
+    },
+    {
+      "id": "dishonesty_ego_s02a",
+      "image": "story/dishonesty_ego/bg/s02a.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ဘာကြောင့်လဲ ခင်ဗျားမှာ သန်မာထွားကျိုင်းတဲ့ သတ္တဝါ တစ်ကောင်ရဲ့ အင်အားမျိုး မရှိဘူးလေ။",
+          "mood": "serious"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒါကြောင့် လက်ဝှေ့ဘုရင်ရှေ့မှာ သိမ်ငယ်စိတ်တွေ ဝင်လာနိုင်တာပါ။",
+          "mood": "serious"
+        }
+      ],
+      "next_scene": "dishonesty_ego_q1"
+    },
+    {
+      "id": "dishonesty_ego_q1",
+      "type": "quiz",
+      "question": "လူတွေ ဘာကြောင့် မရိုးသားချင်ကြတာလဲ။",
+      "options": [
+        "အတ္တကြောင့်",
+        "အချိန်မလောက်လို့",
+        "ခရီးဝေးလို့",
+        "အအေးမိလို့"
+      ],
+      "answer": 0,
+      "hint": "ဇာတ်လမ်းရဲ့ အစပိုင်းမှာ တိုက်ရိုက် ဖြေဆိုထားပါတယ်။",
+      "reward_jigsaw": "p_dishonesty_ego:1",
+      "next_scene": "dishonesty_ego_s03"
+    },
+    {
+      "id": "dishonesty_ego_s03",
+      "video_file": "story/dishonesty_ego/vid/s03.mp4",
+      "loop": false,
+      "sound": "story/dishonesty_ego/audio/s03.mp3",
+      "hint": "ဝန်ကြီးချုပ်ဖြစ်နေလည်း သိပ္ပံပညာရှင်ရှေ့မှာ ဘယ်လိုဖြစ်သွားမလဲ ကြည့်ပါ။",
+      "lines": [
+        {
+          "who": "president",
+          "text": "ခင်ဗျား နိုင်ငံတစ်ခုရဲ့ ဝန်ကြီးချုပ် ဖြစ်ကောင်း ဖြစ်နိုင်ပါတယ်။ ဒါပေမဲ့ သိပ္ပံပညာရှင် အိုင်စတိုင်း (Albert Einstein) နဲ့ ပက်ပင်းတိုးရင်တော့ ခင်ဗျားဟာ ပိစိကလေး ဖြစ်သွားမှာ။",
+          "mood": "small"
+        },
+        {
+          "who": "einstein",
+          "text": "အဲဒီအခါ ကျရင်တော့ ဝန်ကြီးချုပ် မဟုတ်တဲ့ လူပုကလေးပါပဲ။",
+          "mood": "wise"
+        }
+      ],
+      "next_scene": "dishonesty_ego_q2"
+    },
+    {
+      "id": "dishonesty_ego_q2",
+      "type": "quiz",
+      "question": "လက်ဝှေ့ဘုရင်ကလေးက ဘယ်သူ့နှာခေါင်းကို တစ်ချက်ထိုးလိုက်ရင် နောက်ကောက်ကျပြီး ထနိုင်မှာ မဟုတ်ဘူးလို့ ဆိုသလဲ။",
+      "options": [
+        "အိုင်စတိုင်း",
+        "ရစ်ဂင် (Ronald Reagan)",
+        "ဝန်ကြီးချုပ်",
+        "သမ္မတ"
+      ],
+      "answer": 1,
+      "hint": "လက်ဝှေ့ဘုရင်ကလေး ထိုးမယ့်သူရဲ့ အမည်ကို ပြန်စဉ်းစားပါ။",
+      "reward_jigsaw": "p_dishonesty_ego:2",
+      "next_scene": "dishonesty_ego_map"
+    },
+    {
+      "id": "dishonesty_ego_map",
+      "type": "map",
+      "subtitle": "ဇာတ်လမ်းထဲက အဓိက နှိုင်းယှဉ်ချက်နေရာများ",
+      "nodes": [
+        {
+          "label": "လက်ဝှေ့ဘုရင်ရှေ့က သမ္မတ",
+          "x": 30,
+          "y": 40,
+          "next_scene": "dishonesty_ego_m1"
+        },
+        {
+          "label": "အိုင်စတိုင်းရှေ့က ဝန်ကြီးချုပ်",
+          "x": 70,
+          "y": 55,
+          "next_scene": "dishonesty_ego_m2"
+        }
+      ],
+      "next_scene": "dishonesty_ego_s04"
+    },
+    {
+      "id": "dishonesty_ego_m1",
+      "image": "story/dishonesty_ego/bg/m1.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ခင်ဗျား အမေရိကန် သမ္မတလည်း ဖြစ်နိုင်ပါတယ်။ ဒါပေမဲ့ လက်ဝှေ့ဘုရင် ကပ်စီးယပ်ကလေး (Muhammad Ali) ရဲ့ ရှေ့ကို ရောက်ရင်တော့ ခင်ဗျား သိမ်ငယ်စိတ်တွေ ခံစားရလိမ့်မယ်။",
+          "mood": "serious"
+        }
+      ],
+      "next_scene": "dishonesty_ego_s04"
+    },
+    {
+      "id": "dishonesty_ego_m2",
+      "image": "story/dishonesty_ego/bg/m2.jpg",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ခင်ဗျား နိုင်ငံတစ်ခုရဲ့ ဝန်ကြီးချုပ် ဖြစ်ကောင်း ဖြစ်နိုင်ပါတယ်။ ဒါပေမဲ့ သိပ္ပံပညာရှင် အိုင်စတိုင်း (Albert Einstein) နဲ့ ပက်ပင်းတိုးရင်တော့ ခင်ဗျားဟာ ပိစိကလေး ဖြစ်သွားမှာ။",
+          "mood": "serious"
+        }
+      ],
+      "next_scene": "dishonesty_ego_s04"
+    },
+    {
+      "id": "dishonesty_ego_s04",
+      "image": "story/dishonesty_ego/bg/s04.jpg",
+      "sound": "story/dishonesty_ego/audio/s04.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အသက်ဟာ မျက်နှာများတဲ့ သဘောရှိတယ်။ ခင်ဗျား လူတိုင်းရဲ့ နယ်ပယ်ထဲကို တိုးဝင်ဖို့ဆိုတာ မဖြစ်နိုင်ဘူး။",
+          "mood": "serious"
+        },
+        {
+          "who": "narrator",
+          "text": "ပြီးတော့ နယ်ပယ်တိုင်းမှာလည်း “ပထမ” ဆိုတာဟာ လုံးဝ မဖြစ်နိုင်ပါဘူး။ တည်ရှိမှုဆိုတာ အဲဒီလို ရွှေ့ပြောင်း သွားတာမျိုး မဟုတ်ဘူး။",
+          "mood": "serious"
+        }
+      ],
+      "next_scene": "dishonesty_ego_q3"
+    },
+    {
+      "id": "dishonesty_ego_q3",
+      "type": "quiz",
+      "question": "သိပ္ပံပညာရှင် အိုင်စတိုင်းနဲ့ ပက်ပင်းတိုးရင် ဝန်ကြီးချုပ်ဖြစ်နိုင်သူဟာ ဘယ်လိုဖြစ်သွားမယ်လို့ ဆိုသလဲ။",
+      "options": [
+        "ပိုကြီးမားလာမှာ",
+        "ပိစိကလေး ဖြစ်သွားမှာ",
+        "သိပ္ပံပညာရှင် ဖြစ်သွားမှာ",
+        "သမ္မတ ဖြစ်သွားမှာ"
+      ],
+      "answer": 1,
+      "hint": "ဝန်ကြီးချုပ် မဟုတ်တဲ့ လူပုကလေးလို ဖြစ်သွားတဲ့အခြေအနေကို ပြန်ကြည့်ပါ။",
+      "reward_jigsaw": "p_dishonesty_ego:3",
+      "next_scene": "dishonesty_ego_q4"
+    },
+    {
+      "id": "dishonesty_ego_q4",
+      "type": "quiz",
+      "question": "နယ်ပယ်တိုင်းနှင့် တည်ရှိမှုတို့နှင့်ပတ်သက်၍ ဇာတ်လမ်းထဲတွင် မည်သို့ဆိုထားသနည်း။",
+      "options": [
+        "နယ်ပယ်တိုင်းမှာ ပထမရနိုင်တယ်",
+        "တည်ရှိမှုဆိုတာ ရွှေ့ပြောင်းသွားတာမျိုးပဲ",
+        "နယ်ပယ်တိုင်းမှာ “ပထမ” ဆိုတာ လုံးဝ မဖြစ်နိုင်ဘူး",
+        "လူတိုင်းရဲ့ နယ်ပယ်ထဲ တိုးဝင်လို့ရတယ်"
+      ],
+      "answer": 2,
+      "hint": "ဇာတ်လမ်းရဲ့ နောက်ဆုံးစာကြောင်းတွေကို သေချာဖတ်ပါ။",
+      "reward_jigsaw": "p_dishonesty_ego:4",
+      "next_scene": "dishonesty_ego_end"
+    },
+    {
+      "id": "dishonesty_ego_end",
+      "type": "chapter_end",
+      "subtitle": "ဇာတ်လမ်း ပြီးဆုံးပါပြီ"
+    }
+  ]
+}

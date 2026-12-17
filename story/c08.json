@@ -1,0 +1,316 @@
+{
+  "message": "မွေးကတည်းက သန့်စင်တဲ့ ရိုးစင်းမှုကို တန်ဖိုးထားပြီး အတ္တနဲ့ ဖိအားတွေအောက်မှာ ကိုယ်ပိုင်ဟန် မပျောက်အောင် ထိန်းသိမ်းပါ။",
+  "bgm": "story/attapanya/audio/bgm.mp3",
+  "characters": [
+    {
+      "id": "narrator",
+      "name": "ဇာတ်ကြောင်းပြောသူ",
+      "color": "#CFD8DC",
+      "image": "https://drive.usercontent.google.com/download?id=1rbKrl9jixjnyhrByPF_5w6ryn1NGBEgd&export=download",
+      "voice": "story/attapanya/voice/narrator.mp3"
+    },
+    {
+      "id": "psych",
+      "name": "ဆရာစိတ်ပညာ",
+      "color": "#7CFC9A",
+      "side": "right",
+      "image": "https://drive.usercontent.google.com/download?id=1IalIF1Q1QtFvUeGuQCPrkurtuiw3scKU&export=download",
+      "voice": "story/attapanya/voice/psych.mp3",
+      "moods": {
+        "happy": "https://drive.usercontent.google.com/download?id=1IalIF1Q1QtFvUeGuQCPrkurtuiw3scKU&export=download"
+      }
+    },
+    {
+      "id": "parent",
+      "name": "မိဘ",
+      "color": "#FFB74D",
+      "side": "left",
+      "image": "https://drive.usercontent.google.com/download?id=1akcHUy_bSlM-Ss-OP_y0aRDMWsCknZRn&export=download",
+      "voice": "story/attapanya/voice/parent.mp3"
+    },
+    {
+      "id": "child",
+      "name": "ကလေးငယ်",
+      "color": "#64B5F6",
+      "side": "right",
+      "image": "https://drive.usercontent.google.com/download?id=1ilDV_WADFn3k3PdNANTa5PaTBeuPmlfv&export=download",
+      "voice": "story/attapanya/voice/child.mp3",
+      "moods": {
+        "happy": "https://drive.usercontent.google.com/download?id=1ilDV_WADFn3k3PdNANTa5PaTBeuPmlfv&export=download"
+      }
+    },
+    {
+      "id": "mentor",
+      "name": "ဆရာသမား",
+      "color": "#BA68C8",
+      "side": "left",
+      "image": "https://drive.usercontent.google.com/download?id=1XWQzMD5OkVg8-G6uzvBwjJFUMAzuXJxk&export=download",
+      "voice": "story/attapanya/voice/mentor.mp3"
+    }
+  ],
+  "puzzles": [
+    {
+      "id": "p_attapanya",
+      "title": "သင်ပုန်းဖြူနဲ့ မျှော်လင့်ချက်",
+      "image": "https://drive.usercontent.google.com/download?id=1yrftI2LwaU4Mf6cdVr0RB3GVFybFiO8N&export=download",
+      "grid": 2
+    }
+  ],
+  "scenes": [
+    {
+      "id": "attapanya_start",
+      "type": "chapter_title",
+      "subtitle": "အတ္တထဲက လမ်းပြမြေပုံ",
+      "next_scene": "attapanya_s01"
+    },
+    {
+      "id": "attapanya_s01",
+      "image": "https://drive.usercontent.google.com/download?id=1fYLioK6kC8rtZOvWF8MwyfOFd72IDbQW&export=download",
+      "video_file": "story/attapanya/vid/s01.mp4",
+      "sound": "story/attapanya/audio/s01.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ကြီးကျယ်ခမ်းနားဖို့ အမိန့်ပေးခံရတဲ့ ခရီးစတင်ပါပြီ။ လူတွေရဲ့ အကြံဉာဏ်တွေက တကယ်ရော ကောင်းရဲ့လား။"
+        },
+        {
+          "who": "psych",
+          "text": "စိတ်ပညာက အတ္တစိတ်ကို အားကောင်းအောင် လုပ်ပေးတာပဲ။ လူဆိုတာ ခွန်အားကောင်းတဲ့ အတ္တရှိမှ ဖြစ်မယ်။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "အတ္တကို မွေးမြူပြီး ဆုပေးဒဏ်ပေးနဲ့ လောဘလမ်းပြပေးလိုက်ကြတယ်တဲ့။"
+        }
+      ],
+      "next_scene": "attapanya_s02"
+    },
+    {
+      "id": "attapanya_s02",
+      "image": "https://drive.usercontent.google.com/download?id=1uZ_aWNWgWfSbG0w1XRNOi6IA-vtLJOs_&export=download",
+      "lines": [
+        {
+          "who": "parent",
+          "text": "သားက အလက်ဇန္ဒား ဘုရင်ကြီးလို၊ သမီးက အီဂျစ် အချစ်နတ်သမီး ဝင်စားသလိုပဲ။"
+        },
+        {
+          "who": "narrator",
+          "text": "မိဘတွေ မျှော်လင့်ချက် ထားလိုက်တာနဲ့ စွမ်းဆောင်ဖို့ ခက်သွားပြီနော်။"
+        },
+        {
+          "who": "parent",
+          "text": "ကိုယ်ပိုင်စွမ်းရည် သက်သေပြနိုင်မှ နေရာရမယ်။ ရိုးသားရင် လူနုံလူအလို့ သတ်မှတ်ခံရမယ်။"
+        }
+      ],
+      "next_scene": "attapanya_s03"
+    },
+    {
+      "id": "attapanya_s03",
+      "image": "https://drive.usercontent.google.com/download?id=1baQU7QK4MNkvEkrrduWrY0iUv1iTxedu&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ရိုးစင်းတဲ့လူ ဖြစ်ဖို့က လူ့အဖွဲ့အစည်း ရည်မှန်းချက် မဖြစ်ခဲ့ပါဘူးတဲ့။"
+        },
+        {
+          "who": "child",
+          "text": "ကျွန်တော်ကတော့ ရိုးစင်းတဲ့သူ ဖြစ်ချင်တယ်။ မွေးကတည်းက သန့်စင်တဲ့ သင်ပုန်းလိုပဲလေ။",
+          "mood": "happy"
+        },
+        {
+          "who": "narrator",
+          "text": "ကလေးငယ်တွေဟာ သန့်ရှင်းတဲ့ သင်ပုန်းလေးတွေလိုပါပဲ။ အဲဒီပေါ်မှာ ဘာတွေ ရေးချလိုက်မလဲ။"
+        }
+      ],
+      "next_scene": "attapanya_q1"
+    },
+    {
+      "id": "attapanya_q1",
+      "type": "quiz",
+      "question": "မွေးကင်းစ ကလေးငယ်တွေ ဘာနဲ့ တူတယ်လို့ ဆိုလဲ။",
+      "options": [
+        "ရှင်းသန့်တဲ့ သင်ပုန်း",
+        "စာအုပ်ဟောင်း တစ်အုပ်",
+        "သံချပ်ကာ ဝတ်စုံ",
+        "ကျောက်တုံး မာကျောကျော"
+      ],
+      "answer": 0,
+      "hint": "စာရေးဖို့ အသင့်ဖြစ်နေတဲ့ အရာလေးပါ။",
+      "reward_jigsaw": "p_attapanya:1",
+      "next_scene": "attapanya_s04"
+    },
+    {
+      "id": "attapanya_s04",
+      "image": "https://drive.usercontent.google.com/download?id=1uZ_aWNWgWfSbG0w1XRNOi6IA-vtLJOs_&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "သင်ပုန်းပေါ်မှာ မိဘတွေက ဖြစ်ရမယ့်ပုံစံတွေ ရေးချပြီးသားပါ။"
+        },
+        {
+          "who": "mentor",
+          "text": "မင်း မုချ အကြီးအကဲ ဖြစ်ကိုဖြစ်ရမယ်။ မဟုတ်ရင် လူ့ဘဝ အလဟဿ နှမြောစရာပဲ။"
+        },
+        {
+          "who": "child",
+          "text": "ကျောင်းဆရာ၊ ဘာသာရေးဆရာ၊ ခေါင်းဆောင်တွေ အကုန်လုံးက အဲဒီလိုပဲ ပြောနေကြတယ်။"
+        }
+      ],
+      "next_scene": "attapanya_s05"
+    },
+    {
+      "id": "attapanya_s05",
+      "image": "https://drive.usercontent.google.com/download?id=1SyK3U1S6Dl1jnwqVGfs8gKtnELL0MkLd&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "တစ်ဖွဲ့ပြီးတစ်ဖွဲ့ ဦးတည်ချက် ပြောင်းပေးနေတာ ပင်ပန်းစရာကြီးနော်။"
+        },
+        {
+          "who": "mentor",
+          "text": "ရည်မှန်းချက် ကြီးကြီးထားပြီး ထိပ်ဆုံးကို တက်ရမယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "ကဲ၊ သင်ပုန်းဖြူပေါ်က စာလုံးတွေကို ဘယ်သူက ရေးချခဲ့တာလဲ။"
+        }
+      ],
+      "next_scene": "attapanya_q2"
+    },
+    {
+      "id": "attapanya_q2",
+      "type": "quiz",
+      "question": "သင်ပုန်းပေါ်မှာ ဘယ်သူတွေက စာလုံးရေးချသလဲ။",
+      "options": [
+        "ကျောင်းဆရာတွေ",
+        "မိဘတွေ",
+        "နိုင်ငံရေး ခေါင်းဆောင်",
+        "ဘာသာရေး ဆရာတွေ"
+      ],
+      "answer": 1,
+      "hint": "အိမ်မှာ အနီးကပ်ဆုံး ချုပ်ကိုင်သူတွေပါ။",
+      "reward_jigsaw": "p_attapanya:2",
+      "next_scene": "attapanya_s06"
+    },
+    {
+      "id": "attapanya_s06",
+      "image": "https://drive.usercontent.google.com/download?id=1SyK3U1S6Dl1jnwqVGfs8gKtnELL0MkLd&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "မိဘတွေကတော့ ဘုရင်ကြီးတွေ၊ နတ်သမီးတွေလို ထင်နေကြတာပေါ့။"
+        },
+        {
+          "who": "psych",
+          "text": "အတ္တအားကောင်းရင် အောင်မြင်မယ်လို့ ကျွန်တော်တို့ ယူဆထားတယ်။"
+        },
+        {
+          "who": "child",
+          "text": "ဒါပေမဲ့ ကျွန်တော် ကိုယ်တိုင်လည်း ရည်မှန်းချက် မထားနိုင်ဘူးလေ။"
+        },
+        {
+          "who": "narrator",
+          "text": "ဒီလို အခြေအနေမျိုးမှာ ဘာလုပ်ရင် အကောင်းဆုံး ဖြစ်မလဲ။"
+        }
+      ],
+      "summary": "ဖိအားတွေကြားမှာ ဘယ်လမ်းကို ရွေးမလဲ။",
+      "choices": [
+        {
+          "text": "ရိုးစင်းစွာ နေထိုင်မယ် 🌱",
+          "next_scene": "attapanya_s07"
+        },
+        {
+          "text": "အကြီးအကဲ ဖြစ်အောင် ကြိုးစားမယ် 👑",
+          "next_scene": "attapanya_s06a",
+          "note": "အတ္တနဲ့ ဖိအားတွေနောက် လိုက်သွားရင် ရိုးစင်းမှု ပျောက်သွားမယ်နော်။"
+        }
+      ]
+    },
+    {
+      "id": "attapanya_s06a",
+      "image": "https://drive.usercontent.google.com/download?id=1ph6mQ3V8b4aPgx9IKJAvjxaqcBwy4BJO&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အကြီးအကဲ ဖြစ်ဖို့ ပြေးလိုက်ပေမဲ့ တကယ့်လက်တွေ့က ပြောင်းပြန် ဖြစ်နေသတဲ့။"
+        }
+      ],
+      "next_scene": "attapanya_s07"
+    },
+    {
+      "id": "attapanya_s07",
+      "image": "https://drive.usercontent.google.com/download?id=1uZ_aWNWgWfSbG0w1XRNOi6IA-vtLJOs_&export=download",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "ရိုးသားသူကို လူနုံလူအလို့ ခေါ်ကြပေမဲ့ သဘာဝကတော့ တစ်မျိုးပါ။"
+        },
+        {
+          "who": "mentor",
+          "text": "အကြီးအကဲ မဖြစ်ရင် ဘဝက နှမြောစရာ ဖြစ်လိမ့်မယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "အကြီးအကဲ မဖြစ်ရင် ဘဝက ဘယ်လို ဖြစ်မယ်လို့ ဆရာသမားတွေ ပြောသလဲ။"
+        }
+      ],
+      "next_scene": "attapanya_q3"
+    },
+    {
+      "id": "attapanya_q3",
+      "type": "quiz",
+      "question": "အကြီးအကဲ မဖြစ်ရင် ဘဝက ဘယ်လို ဖြစ်မယ်ဆိုလဲ။",
+      "options": [
+        "ငြိမ်းချမ်းသွားမယ်",
+        "ရိုးစင်းလာမယ်",
+        "အလဟဿ နှမြောစရာ",
+        "သန့်စင်သွားမယ်"
+      ],
+      "answer": 2,
+      "hint": "ဆရာသမားတွေ ခြောက်လှန့်တဲ့ စကားလုံးပါ။",
+      "reward_jigsaw": "p_attapanya:3",
+      "next_scene": "attapanya_s08"
+    },
+    {
+      "id": "attapanya_s08",
+      "image": "https://drive.usercontent.google.com/download?id=1baQU7QK4MNkvEkrrduWrY0iUv1iTxedu&export=download",
+      "video_file": "story/attapanya/vid/s08.mp4",
+      "sound": "story/attapanya/audio/s08.mp3",
+      "lines": [
+        {
+          "who": "narrator",
+          "text": "အဆုံးသတ်နား ရောက်လာပြီ။ ဆုပေးဒဏ်ပေး ပညာရေးက ဘာကို ချမှတ်ပေးခဲ့သလဲ။"
+        },
+        {
+          "who": "psych",
+          "text": "သင်ကြားမှု ပညာရေးက ဆုပေးဒဏ်ပေးနဲ့ လမ်းညွှန်ပေးတယ်။"
+        },
+        {
+          "who": "narrator",
+          "text": "တကယ့်လက်တွေ့မှာတော့ လူတွေပြောသလို မဟုတ်ဘဲ ပြောင်းပြန် ဖြစ်နေပါတယ်တဲ့။"
+        }
+      ],
+      "next_scene": "attapanya_q4"
+    },
+    {
+      "id": "attapanya_q4",
+      "type": "quiz",
+      "question": "ဆုပေးဒဏ်ပေး ပညာရေးက ဘာလုပ်ထုံး ချမှတ်လဲ။",
+      "options": [
+        "ရိုးသားမှု လမ်းစဉ်",
+        "ငြိမ်သက်မှု လမ်းစဉ်",
+        "မျှဝေမှု လမ်းစဉ်",
+        "လောဘ လုပ်ထုံးလုပ်နည်း"
+      ],
+      "answer": 3,
+      "hint": "အတ္တစိတ်နဲ့ ဆက်စပ်နေတဲ့ အရာတစ်ခုပါ။",
+      "reward_jigsaw": "p_attapanya:4",
+      "next_scene": "attapanya_end"
+    },
+    {
+      "id": "attapanya_end",
+      "type": "chapter_end",
+      "subtitle": "လက်တွေ့ကတော့ ပြောင်းပြန်ပါပဲ"
+    }
+  ]
+}
